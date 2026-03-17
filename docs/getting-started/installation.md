@@ -6,6 +6,8 @@ sidebar_order: 2
 
 # Installation
 
+> Need to remove Nanocoder? See [Uninstalling Nanocoder](uninstalling.md) for full uninstall instructions.
+
 ## For Users
 
 ### NPM

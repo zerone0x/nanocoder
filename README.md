@@ -45,6 +45,7 @@ nanocoder run --provider openrouter "refactor database module"
 Full documentation is available online at **[docs.nanocollective.org](https://docs.nanocollective.org/nanocoder/docs)** or in the [docs/](docs/) folder:
 
 - **[Getting Started](docs/getting-started/index.md)** - Installation, setup, and first steps
+- **[Uninstalling](docs/getting-started/uninstalling.md)** - Remove Nanocoder and reset configuration
 - **[Configuration](docs/configuration/index.md)** - AI providers, MCP servers, preferences, logging, timeouts
 - **[Features](docs/features/index.md)** - Custom commands, checkpointing, development modes, task management, and more
 - **[Commands Reference](docs/commands.md)** - Complete list of built-in slash commands
